@@ -1,6 +1,6 @@
 In config/initializer/stats_admin.rb, use constraint to make sure user is in certain group
 
-`class Sufia::StatsAdmin
+`Sufia::StatsAdmin
   def self.matches?(request)
     current_user = request.env['warden'].user
     return false if current_user.blank?

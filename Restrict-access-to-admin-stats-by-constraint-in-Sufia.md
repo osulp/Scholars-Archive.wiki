@@ -1,4 +1,4 @@
-In config/initializer/stats_admin.rb, use constraint to make sure user is in certain group
+In config/initializer/stats_admin.rb, use constraint to make sure only accessible to user in certain group
 
 `Sufia::StatsAdmin
   def self.matches?(request)

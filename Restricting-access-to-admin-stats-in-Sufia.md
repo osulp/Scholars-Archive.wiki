@@ -20,4 +20,4 @@ then in config/initializer/stats_admin.rb
   end
 end`
 
-constraints is defined by matches to request by making sure the user is in the admin
+constraints is defined by matches to request by making sure the user is in certain group

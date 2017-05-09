@@ -1,4 +1,4 @@
-If you want to configure scholars archive to use CAS, first you must copy over the local_env.example.yml to simply local_env.example.yml. 
+If you want to configure scholars archive to use CAS, first you must copy over the local_env.example.yml to simply local_env.yml. 
 ```
 mv config/local_env.example.yml config/local_env.yml
 ```

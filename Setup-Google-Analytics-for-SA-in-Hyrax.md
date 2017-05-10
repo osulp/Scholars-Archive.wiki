@@ -11,17 +11,7 @@ Edit config/analytics.yml on the shared dir with the following information
 * An application name (you can make this up)
 * An application version (you can make this up)
 ### Pre-load Legato
-Add legato.rb to config/initializer on shared dir
-Rails.application.config.after_initialize do
-  # If Google Analytics are enabled, pre-load the models which rely on
-  # Legato::Model.extended(base) dynamic profile method generation. Non-production
-  # environments wouldn't necessarily have this eager loaded by default.
-  if Hyrax.config.analytics
-     require 'legato'
-     require 'hyrax/pageview'
-     require 'hyrax/download'
-  end
-end
+Add legato.rb (https://github.com/osulp/Scholars-Archive/blob/5445d7c1c8b18585815ed3cae0c31a59299e3dc2/config/initializers/legato.rb) to config/initializer on shared dir
 ### Create a new Google Analytics property for tracking with SA@OSU
 1. Login to https://analytics.google.com and you need privilege to create a new property under the OSU Libraries account (contact Ryan Ordway), the property id for SA@OSU Hyrax is UA-35760875-19
 2. Grant the client email of SA@OSU write and access permission to the new property: go to the Admin tab for your Google Analytics account. Click on User Management, in the Account column, and add "Read & Analyze" permissions for the OAuth client email address.

@@ -5,3 +5,5 @@ Table of Contents
 -----------------
 
 1. [Adding Administrators](Adding-Administrators)
+2. [Install Sufia Locally](Install-Sufia-Locally)
+3. [How to setup Google Analytics for SA in Hyrax](How-to-setup-Google-Analytics-for-SA-in-Hyrax)

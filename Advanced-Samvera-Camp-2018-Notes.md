@@ -53,13 +53,12 @@ Each adminset has a permission template: it manages what workflows are available
 
 **More custom workflow examples:**
 
-* Workflow with two step mediated deposit
+* Workflow with two step mediated deposit https://github.com/curationexperts/laevigata/blob/master/config/workflows/laney_graduate_school.json
 
-https://github.com/curationexperts/laevigata/blob/master/config/workflows/laney_graduate_school.json
+* Workflow with takedown example https://github.com/pulibrary/plum/blob/master/config/workflows/books_workflow.json
 
-* Workflow with takedown example
-
-https://github.com/pulibrary/plum/blob/master/config/workflows/books_workflow.json
+* Workflow with draft state example
+https://github.com/RepoCamp/asc2018-team1/blob/master/config/workflows/simple_deposit_workflow.json
 
 **Class notes:**
 

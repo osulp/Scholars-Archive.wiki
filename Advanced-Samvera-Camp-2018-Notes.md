@@ -1,26 +1,26 @@
-# Day 1
+## Day 1
 
-## The Actor Stack
+### The Actor Stack
 
-### How to inspect the actor stack in Hyrax
+**How to inspect the actor stack in Hyrax**
 
 The `logging_actor` can be placed at the top of the actor stack, and it will log any actors being called and if their return value was false. Source code for `logging_actor` https://github.com/RepoCamp/asc2018/compare/logging_actor
 
-### Extending the actor stack in Hyrax
+**Extending the actor stack in Hyrax**
 https://github.com/RepoCamp/asc2018/wiki/Extending-Hyrax#extending-the-actor-stack
 
-### Examples of invocation patterns in the actor stack
+**Examples of invocation patterns in the actor stack**
 http://samvera.github.io/actor_stack.html#control-flow-examples-and-invocation-patterns
 
-## Sidekiq reliability
+### Sidekiq reliability
 
 When a Sidekiq process is crashed, the fetched jobs by that Sidekiq process which are not yet finished get lost forever when using `basic_fetch` strategy that comes with the open source version of Sidekiq. On the other hand,
 `super_fetch` strategy available in Sidekiq Pro can help with reliability of background processes. Source:
 https://blog.bigbinary.com/2018/05/08/increase-reliability-of-background-job-processing-using-super_fetch-of-sidekiq-pro.html
 
-# Day 2
+## Day 2
 
-## Workflow exercises
+### Workflow exercises
 
 **Set workflow for `Default Admin Set` to workflow with name `one_step_mediated_deposit`**
 
@@ -51,7 +51,7 @@ irb(main):014:0> geh.permission_template.active_workflow
 Observation:
 Each adminset has a permission template: it manages what workflows are available
 
-### More custom workflow examples:
+**More custom workflow examples:**
 
 * Workflow with two step mediated deposit
 
@@ -61,24 +61,24 @@ https://github.com/curationexperts/laevigata/blob/master/config/workflows/laney_
 
 https://github.com/pulibrary/plum/blob/master/config/workflows/books_workflow.json
 
-### Class notes:
+**Class notes:**
 
 https://github.com/RepoCamp/asc2018/wiki/Workflows
 
-# Day 3
+## Day 3
 
-## Intro to Valkyrie:
+### Intro to Valkyrie:
 
 * The main purpose of Valkyrie is to have a new layer on top of Fedora and Solr. This could be used in hyrax as a gem, which would basically be replacing `ActiveFedora` and allow hyrax to switch fedora with other backends to store metadata and files.
 * Valkyrie is based on the Active record pattern and the data mapper pattern. Change sets in Valkyrie is used in place of simple forms or hydra forms.
 * Figgy is a classic hydra head with valkery
 * Intro to Valkyrie Slides https://docs.google.com/presentation/d/14WcElDnLyFiiXafMqxHeyvbbG7gfzJ4v-9wCTMIn0I4/edit#slide=id.p
 
-## Valkyrie based apps in production and in current development
+**Valkyrie based apps in production and in current development**
 * Production application on Valkyrie https://github.com/pulibrary/figgy
 * Penn state’s in progress app https://github.com/psu-libraries/cho
 
-## Additional notes:
+### Additional notes:
 * Abstraction clauses 
 * Dry-rb, see Dry-transaction gem
 * Trailblazer

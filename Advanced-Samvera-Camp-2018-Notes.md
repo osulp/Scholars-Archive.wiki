@@ -12,7 +12,7 @@ https://github.com/RepoCamp/asc2018/wiki/Extending-Hyrax#extending-the-actor-sta
 **Examples of invocation patterns in the actor stack**
 http://samvera.github.io/actor_stack.html#control-flow-examples-and-invocation-patterns
 
-### Sidekiq reliability
+### Sidekiq Reliability
 
 When a Sidekiq process is crashed, the fetched jobs by that Sidekiq process which are not yet finished get lost forever when using `basic_fetch` strategy that comes with the open source version of Sidekiq. On the other hand,
 `super_fetch` strategy available in Sidekiq Pro can help with reliability of background processes. Source:

@@ -64,6 +64,9 @@ https://github.com/RepoCamp/asc2018-team1/blob/master/config/workflows/simple_de
 
 https://github.com/RepoCamp/asc2018/wiki/Workflows
 
+**Footer with version**
+https://github.com/RepoCamp/asc2018-team1/commit/ec71bc409fa2c138cd922479097d00427a3d777e
+
 ## Day 3
 
 ### Intro to Valkyrie:

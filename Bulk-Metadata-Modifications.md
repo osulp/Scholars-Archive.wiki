@@ -12,6 +12,7 @@ Sometimes we need to modify a bunch of metadata in one fell swoop. A rake task w
 - A `*` value in the `from` column indicates that all current values in the metadata field will be replaced
 - The `to` column can have a pipe-delimited (`|`) value to add multiple values to the metadata field
 
+### Example Data
 Consider the following data as an example of what the rake task expects for performing bulk metadata updates:
 
 ```

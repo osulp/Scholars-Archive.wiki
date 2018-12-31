@@ -9,14 +9,21 @@ Occasionally, there is a need to add many existing works to a collection in Scho
 all_ids = [1,2,3,4]
 collection_id = 'abc'
 
+datetime_today = Time.now.strftime('%Y%m%d%H%M%S')
+logger = ActiveSupport::Logger.new("#{Rails.root}/log/bulk-collection-additions-#{datetime_today}.log")
+logger.info 'Processing bulk collection additions'
+
 the_collection = Collection.find(collection_id)
 the_collection.reindex_extent = Hyrax::Adapters::NestingIndexAdapter::LIMITED_REINDEX
+logger.info "Adding works to collection #{collection_id}"
 
 all_ids.each_slice(1000) do |ids|
+  logger.info "Adding batch of work ids: #{ids.join(',')}"
   works = ActiveFedora::Base.find(ids)
   works.each do |w|
     w.member_of_collections << the_collection
     w.save
+    logger.info "Added work #{w.id}"
   end
 end
 ```

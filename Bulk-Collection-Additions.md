@@ -6,14 +6,18 @@ Occasionally, there is a need to add many existing works to a collection in Scho
 **ActiveFedora Query Limit** : `ActiveFedora::Base.find` is a heavy query and should probably be limited to an array of 1000 or fewer work IDs.
 
 ```
-ids = [1,2,3,4]
+all_ids = [1,2,3,4]
 collection_id = 'abc'
 
 the_collection = Collection.find(collection_id)
 the_collection.reindex_extent = Hyrax::Adapters::NestingIndexAdapter::LIMITED_REINDEX
-works = ActiveFedora::Base.find(ids)
-works.each do |w|
-  w.member_of_collections << the_collection
-  w.save
+
+all_ids.each_slice(1000) do |ids|
+  works = ActiveFedora::Base.find(ids)
+  works.each do |w|
+    w.member_of_collections << the_collection
+    w.save
+  end
 end
 ```
+

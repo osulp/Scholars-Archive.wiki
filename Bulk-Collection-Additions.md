@@ -28,3 +28,11 @@ all_ids.each_slice(1000) do |ids|
 end
 ```
 
+### Running it in the background
+Set the process in the background, and set the shell to not send a HUP command to prevent the process from dying from an unnaturally short timespan. 
+
+```
+<ctrl>-<z>
+bg
+disown -a
+``` 

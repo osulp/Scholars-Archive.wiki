@@ -5,6 +5,9 @@ Sometimes we need to modify a bunch of metadata in one fell swoop. A rake task w
 - A spreadsheet with the proper format and data
 - Running the rake task on the server
 
+## Scheduling
+Bulk updates are scheduled to be run weekly on Thursdays. Members of the development team are responsible for self-identifying as responsible for running the weekly updates. 
+
 ## Spreadsheet Details
 ### Special Considerations
 - The value in the `from` column must be filled in every row

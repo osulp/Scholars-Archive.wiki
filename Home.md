@@ -1,11 +1,16 @@
 ScholarsArchive@OSU Development Wiki
 ====================================
 
-Table of Contents
------------------
+### Setup and Configuration
 
-1. [Adding Administrators](Adding-Administrators)
-2. [Install ScholarsArchive@OSU Locally](Install-ScholarsArchive-Locally)
-3. [How to setup Google Analytics for SA in Hyrax](How-to-setup-Google-Analytics-for-SA-in-Hyrax)
-4. [Perform bulk metadata updates](Bulk-Metadata-Modifications)
-5. [Perform bulk collection addition](Bulk-Collection-Additions)
+* [Install ScholarsArchive@OSU Locally](Install-ScholarsArchive-Locally)
+* [Adding Administrators](Adding-Administrators)
+* [How to setup Google Analytics for SA in Hyrax](How-to-setup-Google-Analytics-for-SA-in-Hyrax)
+* [Configuration of CAS](Configuration-of-CAS-in-Scholars-Archive-and-You)
+* [OSU API Integration](OSU-API-Integration)
+
+### Metadata and Maintenance
+
+* [Perform bulk metadata updates](Bulk-Metadata-Modifications)
+* [Perform bulk collection addition](Bulk-Collection-Additions)
+* [Update fetched label and reindex](Update-Fetched-Label-and-Reindex)

@@ -12,10 +12,13 @@ Bulk updates are scheduled to be run weekly on Thursdays. Members of the develop
 ### Special Considerations
 - The value in the `from` column must be filled in every row
 - A `+` value in the `from` column indicates that a value will be added the metadata field
+- A `-` value in the `from` column indicates that a value or values separated with `|` will be removed from the metadata in a multi-value field
 - A `*` value in the `from` column indicates that all current values in the metadata field will be replaced
 - The `to` column can have a pipe-delimited (`|`) value to add multiple values to the metadata field
 
 ### Example Data
+Example 1:
+
 Consider the following data as an example of what the rake task expects for performing bulk metadata updates:
 
 ```
@@ -27,6 +30,11 @@ fb494b17q,http://opaquenamespace.org/ns/osuAcademicUnits/qGjPkk5M,http://id.loc.
 - **from** : The value as it exists in the system, this value can be a `*` to indicate __any__ value.
 - **to** : The desired change to the existing value
 - **property** : The property name, as tracked in the Metadata Application Profile, of the metadata value to change
+
+Example 2
+
+The following example uses the `-` operator to remove specific values from the metadata.
+_Example coming soon!_
 
 ## Run the rake task on the server
 - Transfer the spreadsheet, in comma-separated values format, to the server. A great directory might be `~/tmp/`.

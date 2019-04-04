@@ -33,8 +33,14 @@ fb494b17q,http://opaquenamespace.org/ns/osuAcademicUnits/qGjPkk5M,http://id.loc.
 
 Example 2
 
-The following example uses the `-` operator to remove specific values from the metadata.
-_Example coming soon!_
+The following example uses the `-` operator to remove only the item with value `http://id.loc.gov/authorities/names/no2011160692` from the `subject` property in work `gm80hv32k`.
+
+Input `subject_remove_uri.csv`:
+```
+id,from,to,property,2046
+gm80hv32k,-,http://id.loc.gov/authorities/names/no2011160692,subject,
+```
+
 
 ## Run the rake task on the server
 - Transfer the spreadsheet, in comma-separated values format, to the server. A great directory might be `~/tmp/`.

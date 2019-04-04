@@ -45,7 +45,7 @@ Example 3
 
 The following example uses the `-` and `+` operators to replace only the item with value `http://id.loc.gov/authorities/names/no2011160692` with `Technical note (Forest Products Laboratory (U.S.))` from the `subject` property in work `gm80hv32k`.
 
-Input `subject_remove_uri.csv`:
+Input `subject_replace_uri_with_text.csv`:
 ```
 id,from,to,property,
 gm80hv32k,-,http://id.loc.gov/authorities/names/no2011160692,subject,

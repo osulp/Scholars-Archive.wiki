@@ -13,7 +13,7 @@ Bulk updates are scheduled to be run weekly on Thursdays. Members of the develop
 - The value in the `from` column must be filled in every row
 - A `+` value in the `from` column indicates that a value will be added the metadata field
 - A `-` value in the `from` column indicates that a value or values separated with `|` will be removed from the metadata in a multi-value field
-- The `-` operator is only supported for multi-value unordered fields with expected type set to `text` like DOI, subject, alt_title, etc. 
+- The `-` operator is only supported for multi-value unordered fields with expected type set to `text` like subject, and alt_title. 
 - A `*` value in the `from` column indicates that all current values in the metadata field will be replaced
 - The `to` column can have a pipe-delimited (`|`) value to add multiple values to the metadata field
 

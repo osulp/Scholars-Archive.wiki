@@ -37,7 +37,7 @@ The following example uses the `-` operator to remove only the item with value `
 
 Input `subject_remove_uri.csv`:
 ```
-id,from,to,property,2046
+id,from,to,property,
 gm80hv32k,-,http://id.loc.gov/authorities/names/no2011160692,subject,
 ```
 

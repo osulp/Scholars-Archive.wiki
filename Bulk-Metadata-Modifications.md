@@ -41,6 +41,16 @@ id,from,to,property,
 gm80hv32k,-,http://id.loc.gov/authorities/names/no2011160692,subject,
 ```
 
+Example 3
+
+The following example uses the `-` and `+` operators to replace only the item with value `http://id.loc.gov/authorities/names/no2011160692` with `Technical note (Forest Products Laboratory (U.S.))` from the `subject` property in work `gm80hv32k`.
+
+Input `subject_remove_uri.csv`:
+```
+id,from,to,property,
+gm80hv32k,-,http://id.loc.gov/authorities/names/no2011160692,subject,
+gm80hv32k,+,Technical note (Forest Products Laboratory (U.S.)),subject,
+```
 
 ## Run the rake task on the server
 - Transfer the spreadsheet, in comma-separated values format, to the server. A great directory might be `~/tmp/`.

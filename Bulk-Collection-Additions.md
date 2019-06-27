@@ -21,6 +21,11 @@ all_ids.each_slice(1000) do |ids|
   logger.info "Adding batch of work ids: #{ids.join(',')}"
   works = ActiveFedora::Base.find(ids)
   works.each do |w|
+    if w.member_of_collections.detect { |c| c.id == collection_id }.present?
+      logger.info "Skipping Work #{w.id}. Work is already in collection #{collection_id}"
+      next
+    end
+
     w.member_of_collections << the_collection
     w.save
     logger.info "Added work #{w.id}"

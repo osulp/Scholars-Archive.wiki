@@ -16,6 +16,7 @@ Bulk updates are scheduled to be run weekly on Thursdays. Members of the develop
 - The `-` operator is only supported for multi-value unordered fields with expected type set to `text` like subject, and alt_title. 
 - A `*` value in the `from` column indicates that all current values in the metadata field will be replaced
 - The `to` column can have a pipe-delimited (`|`) value to add multiple values to the metadata field
+- The `to` column can have an empty cell to indicate that a value or values can be removed from the metadata
 
 ### Example Data
 Example 1:
@@ -51,6 +52,16 @@ Input `subject_replace_uri_with_text.csv`:
 id,from,to,property,
 gm80hv32k,-,http://id.loc.gov/authorities/names/no2011160692,subject,
 gm80hv32k,+,Technical note (Forest Products Laboratory (U.S.)),subject,
+```
+
+Example 4
+
+The following example uses the `*` under `from` and an empty cell under `to` to remove all items from `keyword` property in work `b2773v82b`.
+
+Sample input `SA_Bulk_Edits_25_July_2019_keyword.csv`:
+```
+id,from,to,property,
+b2773v82b,*,,keyword,
 ```
 
 ## Run the rake task on the server

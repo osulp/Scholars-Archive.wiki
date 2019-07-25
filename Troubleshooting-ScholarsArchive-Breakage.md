@@ -20,3 +20,11 @@ If you see a LDP::Conflict, that is a good sign.
   - Fire up the rails console 
   - Run `[::Noid::Rails::Service.new.minter.mint, ::Noid::Rails::Service.new.minter.mint]` 
   - Try and ingest a work again.
+
+Last resort if nothing else is working 
+- Kill sidekiq and puma and either let monit.d restart them or to restart them in the shared/app.sh or shared/sidekiq.sh scripts
+
+### Other troubleshooting ideas 
+* For Web Server-based errors:  Parse the puma.log for errors  Parse puma.err.log 
+* For App-based Errors:  parse production.log 
+

@@ -24,6 +24,16 @@ If you see a LDP::Conflict, that is a good sign.
 Last resort if nothing else is working 
 - Kill sidekiq and puma and either let monit.d restart them or to restart them in the shared/app.sh or shared/sidekiq.sh scripts
 
+### Scholars Archive goes down because of memory issues
+
+Look to see if there are multiple puma processes running on the production server. You can do this by running `ps -ef | grep puma` If there are multiple processes running and scholars archive intermittently goes down, then try restarting monit, which manages the puma processes. `sudo /usr/bin/monit restart all`. Let the puma processes be killed and then a new one spun up. 
+
+If this happens, make sure tomcat is running as well with `ps -ef | grep tomcat`. If no results are found then make sure tomcat is running, because thats what contains fedora. Run `sudo /sbin/service tomcat restart` and let tomcat spin up. 
+
+This should resolve any memory issues that are around due to too many puma processes being spun up and killed.
+
+NOTE: THIS CAN HAPPEN AFTER A MANUAL DEPLOY. SO MAKE SURE YOU RESTART MONIT AFTER A DEPLOY TO MAKE SURE ITS RUNNING CLEAN.
+
 ### Other troubleshooting ideas 
 * For Web Server-based errors:  Parse the puma.log for errors  Parse puma.err.log 
 * For App-based Errors:  parse production.log 

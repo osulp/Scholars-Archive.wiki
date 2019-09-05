@@ -11,8 +11,8 @@ ScholarsArchive@OSU Development Wiki
 
 ### Metadata and Maintenance
 **NOTE**: BULK UPDATES FROM SPREADSHEET AND UPDATES METADATA OF EXISTING ITEMS
-**NOTE**: BULK COLLECTION ADDITIONS ADDS WORKS TO EXISTING COLLECTIONS
-NOTE: BULK INGEST INGESTS NEW ITEMS
+**NOTE**: BULK COLLECTION ADDITIONS ADDS WORKS TO EXISTING COLLECTIONS\n
+**NOTE**: BULK INGEST INGESTS NEW ITEMS
 
 * [Perform bulk metadata updates](Bulk-Metadata-Modifications)
 * [Perform bulk collection addition](Bulk-Collection-Additions)

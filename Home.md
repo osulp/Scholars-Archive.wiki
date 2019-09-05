@@ -10,7 +10,11 @@ ScholarsArchive@OSU Development Wiki
 * [OSU API Integration](OSU-API-Integration)
 
 ### Metadata and Maintenance
+NOTE: BULK UPDATES TAKES A SPREADSHEET AND UPDATES THE METADATA OF EXISTING ITEMS
+NOTE: BULK COLLECTION ADDITIONS ADDS WORKS TO EXISTING COLLECTIONS
+NOTE: BULK INGEST INGESTS NEW ITEMS
 
 * [Perform bulk metadata updates](Bulk-Metadata-Modifications)
 * [Perform bulk collection addition](Bulk-Collection-Additions)
+* [Perform bulk ingest]
 * [Update fetched label and reindex](Update-Fetched-Label-and-Reindex)

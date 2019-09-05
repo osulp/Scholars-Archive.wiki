@@ -16,5 +16,5 @@ NOTE: BULK INGEST INGESTS NEW ITEMS
 
 * [Perform bulk metadata updates](Bulk-Metadata-Modifications)
 * [Perform bulk collection addition](Bulk-Collection-Additions)
-* [Perform bulk ingest](Bulk Ingest)
+* [Perform bulk ingest](Perform-Bulk-Ingest)
 * [Update fetched label and reindex](Update-Fetched-Label-and-Reindex)

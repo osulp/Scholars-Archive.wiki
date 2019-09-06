@@ -18,3 +18,20 @@ Bulk Ingests will be worked into the regular bulk updates which are occurring in
 * Files will be hosted in a box folder provided in the ticket
 * The Spreadsheets filenames should match exactly with the files in the box folder.
   * If the filename and spreadsheet filename don't match, change the filename in the spreadsheet to match the file
+* The spreadsheet should contain numbered columns for the ordered fields. (E.G. Creator 1, Creator 2)
+* The language field should contain the URI for the language.
+
+# Example Data
+
+https://docs.google.com/spreadsheets/d/1jIEXGgSJTiXVis9y3Uu93bJtYsVnC6_TVHJsF2e-gGc/edit#gid=261789307
+
+# Run the rake task on the server
+
+* Download the spreadsheet locally as a CSV
+  * `scp /path/to/spreadsheet USER@SERVERNAME:/path/to/remote/server/spreadsheet`
+* Download the files from box locally and extract it if it is a zip folder
+  * `scp /path/to/file USER@SERVERNAME:/path/to/remote/server/file`
+* Execute the rake task
+  * `bundle exec rails scholars_archive:bulk_update_csv csv=/path/to/remove/server/file path=/path/to/files`
+* Watch the logs
+  * `ls -ltr log/bulk-ingest-csv*`

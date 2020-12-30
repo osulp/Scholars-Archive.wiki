@@ -2,7 +2,7 @@ Derivatives are powered by the https://github.com/samvera/hydra-derivatives gem.
 
 Little to no customization is currently done by the Scholar's Archive code. 
 
-CreateDerivativesJob is typically what runs on each Work via Sidekiq, though occasionally this can fail.
+CreateDerivativesJob ([Hyrax code](https://github.com/samvera/hyrax/blob/master/app/jobs/create_derivatives_job.rb)) is typically what runs on each Work via Sidekiq, though occasionally this can fail.
 
 Content files live at the FileSet level.
 

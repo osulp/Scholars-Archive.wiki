@@ -48,6 +48,59 @@ response['response']['docs'].map{|x| x["id"]}.each do |pid|
 end
 ```
 
+### Fixing Problems with Fetched Labels
+If the indexed label is not the desired one (possibly non-English), Blazegraph can be directly updated and then a reindex of affected works can happen. An example is fetches for the Linus Pauling Institute wikidata URI ( http://www.wikidata.org/entity/Q3151762 ) were returning Chinese or Azerbaijani labels. In addition, the default response from wikidata in RDF/XML format is currently (March 2021) invalid and causes errors when parsed.
+
+Load graph of wikidata URI locally (?flavor=dump is optional, removes 'extra' external entity statements) [Wikidata access info](https://www.wikidata.org/wiki/Wikidata:Data_access#Linked_Data_interface)
+```ruby
+g = RDF::Graph.load('https://www.wikidata.org/wiki/Special:EntityData/Q3151762.ttl?flavor=dump')
+```
+
+Delete all existing name/label statements (prefLabel, label, name)
+```ruby
+g.delete([RDF::URI('http://www.wikidata.org/entity/Q3151762'), RDF::URI('http://www.w3.org/2004/02/skos/core#prefLabel'), nil])
+g.delete([RDF::URI('http://www.wikidata.org/entity/Q3151762'), RDF::URI('http://www.w3.org/2000/01/rdf-schema#label'), nil])
+g.delete([RDF::URI('http://www.wikidata.org/entity/Q3151762'), RDF::URI('http://schema.org/name'), nil])
+```
+
+Set new label and language
+```ruby
+new_label = RDF::Literal.new("Linus Pauling Institute", language:'en')
+```
+
+Add back name/label statements for English value
+```ruby
+g << RDF::Statement(RDF::URI('http://www.wikidata.org/entity/Q3151762'), RDF::URI('http://www.w3.org/2004/02/skos/core#prefLabel'), new_label)
+g << RDF::Statement(RDF::URI('http://www.wikidata.org/entity/Q3151762'), RDF::URI('http://www.w3.org/2000/01/rdf-schema#label'), new_label)
+g << RDF::Statement(RDF::URI('http://www.wikidata.org/entity/Q3151762'), RDF::URI('http://schema.org/name'), new_label)
+```
+
+Check current statements on graph (several ways to query depending on what you want to see)
+```ruby
+g.statements.each do |s|
+puts s
+end
+```
+
+(If not done already) Clear existing statements cached in triplestore
+```ruby
+@triplestore.delete('http://www.wikidata.org/entity/Q3151762')
+```
+
+Store new edited graph in triplestore
+```ruby
+@triplestore.store(g)
+```
+
+Fetch label for work value. If correct, update work's index
+```ruby
+tps.fetch_top_label(work.other_affiliation)
+work.update_index
+```
+
+
+
+
 
 ### Relevant Source Code
 * https://github.com/osulp/Scholars-Archive/blob/master/app/services/scholars_archive/triple_powered_service.rb

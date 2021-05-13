@@ -19,7 +19,12 @@ Bulk Ingests will be worked into the regular bulk updates which are occurring in
 * The Spreadsheets filenames should match exactly with the files in the box folder.
   * If the filename and spreadsheet filename don't match, change the filename in the spreadsheet to match the file
 * The spreadsheet should contain numbered columns for the ordered fields. (E.G. Creator 1, Creator 2)
-* The language field should contain the URI for the language.
+* URIs are required for the following fields:
+  * language
+  * academic_affiliation
+  * other_affiliation
+  * rights_statement
+  * license
 
 # Example Data
 

@@ -41,6 +41,6 @@ https://docs.google.com/spreadsheets/d/1jIEXGgSJTiXVis9y3Uu93bJtYsVnC6_TVHJsF2e-
 * Download the files from box locally and extract it if it is a zip folder
   * `scp /path/to/file USER@SERVERNAME:/path/to/remote/server/file`
 * Execute the rake task
-  * `bundle exec rails scholars_archive:bulk_ingest_csv csv=/path/to/remote/server/file path=/path/to/files`
+  * `bundle exec rails scholars_archive:bulk_ingest_csv csv=/path/to/remote/server/file path=/path/to/files user={USERNAME}`
 * Watch the logs
   * `ls -ltr log/bulk-ingest-csv*`

@@ -6,7 +6,7 @@ ScholarsArchive@OSU Development Wiki
 * [Install ScholarsArchive@OSU Locally](Install-ScholarsArchive-Locally)
 * [Adding Administrators](Adding-Administrators)
 * [How to setup Google Analytics for SA in Hyrax](How-to-setup-Google-Analytics-for-SA-in-Hyrax)
-* [Configuration of CAS](Configuration-of-CAS-in-Scholars-Archive-and-You)
+* [Configuration of CAS](https://github.com/osulp/Scholars-Archive/wiki/Configuration-of-CAS-in-Scholars-Archive)
 * [OSU API Integration](OSU-API-Integration)
 
 ### Metadata and Maintenance

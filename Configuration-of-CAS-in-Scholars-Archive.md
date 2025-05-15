@@ -4,7 +4,7 @@ When the file is active, set the values to:
 
 ```yaml
 - SCHOLARSARCHIVE_CAS_BASE_URL=https://login.oregonstate.edu/cas
-- SCHOLARSARCHIVE_CAS_VALIDATE_URL=https://login.oregonstate.edu/cas/samlValidate
+- SCHOLARSARCHIVE_CAS_VALIDATE_URL=https://login.oregonstate.edu/cas/serviceValidate
 ```
 
 Restart the Docker containers. You may need to edit your local `/etc/hosts` file to use the approved domain for test site use.
